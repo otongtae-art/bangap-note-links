@@ -280,10 +280,8 @@
             <div class="meta">
               <div class="top-tags">
                 <span class="code-pill">#${esc(x.code)}</span>
-                ${x.discount_rate ? `<span class="badge">${esc(x.discount_rate)}%</span>` : ""}
               </div>
               <div class="name">${esc(x.name)}</div>
-              <div class="price">${fmt(x.price)}</div>
             </div>
           </a>`;
       }).join("");

@@ -6,6 +6,7 @@
       "name": "새 상품",
       "price": 9900,
       "discount_rate": null,
+      "image_url": "",
       "url": "https://link.coupang.com/a/new1"
     },
     {
@@ -14,6 +15,7 @@
       "name": "테스트 상품 2 극세사 전기요 싱글",
       "price": 19902,
       "discount_rate": null,
+      "image_url": "",
       "url": "https://link.coupang.com/a/test2"
     },
     {
@@ -22,6 +24,7 @@
       "name": "테스트 상품 1 극세사 전기요 싱글",
       "price": 19901,
       "discount_rate": null,
+      "image_url": "",
       "url": "https://link.coupang.com/a/test1"
     },
     {
@@ -30,6 +33,7 @@
       "name": "테스트 상품 0 극세사 전기요 싱글",
       "price": 19900,
       "discount_rate": null,
+      "image_url": "",
       "url": "https://link.coupang.com/a/test0"
     }
   ]

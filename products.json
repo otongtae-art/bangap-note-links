@@ -1,40 +1,13 @@
 {
   "items": [
     {
-      "id": 4,
-      "code": "004",
-      "name": "새 상품",
-      "price": 9900,
-      "discount_rate": null,
-      "image_url": "",
-      "url": "https://link.coupang.com/a/new1"
-    },
-    {
-      "id": 3,
-      "code": "003",
-      "name": "테스트 상품 2 극세사 전기요 싱글",
-      "price": 19902,
-      "discount_rate": null,
-      "image_url": "",
-      "url": "https://link.coupang.com/a/test2"
-    },
-    {
       "id": 2,
       "code": "002",
-      "name": "테스트 상품 1 극세사 전기요 싱글",
-      "price": 19901,
+      "name": "동서 한잔용 보리차, 1.5g, 100개입, 1개",
+      "price": 6250,
       "discount_rate": null,
-      "image_url": "",
-      "url": "https://link.coupang.com/a/test1"
-    },
-    {
-      "id": 1,
-      "code": "001",
-      "name": "테스트 상품 0 극세사 전기요 싱글",
-      "price": 19900,
-      "discount_rate": null,
-      "image_url": "",
-      "url": "https://link.coupang.com/a/test0"
+      "image_url": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/62746689965934-a6a64e51-7430-4fb8-b8f1-ebbdb6413e10.jpg",
+      "url": "https://link.coupang.com/a/i2pIcqCytM"
     }
   ]
 }

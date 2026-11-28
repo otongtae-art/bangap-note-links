@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": 14,
+      "code": "014",
+      "name": "닥터룩스 LED 하이드로 파워 맥스 100 무선센서등, 혼합색상, 1개",
+      "price": 44900,
+      "discount_rate": 7,
+      "image_url": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/10/23/18/1/6480e218-54c9-47c1-954b-505f014633af.jpg",
+      "url": "https://link.coupang.com/a/i2I8KmXoXY"
+    },
+    {
+      "id": 13,
+      "code": "013",
+      "name": "락앤락 메트로 머그 텀블러, 올드타운아이보리, 600ml, 1개",
+      "price": 17950,
+      "discount_rate": 48,
+      "image_url": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/177223763839530-4f30f9b3-f15e-4f52-88f6-c39fb1963cca.jpg",
+      "url": "https://link.coupang.com/a/i2I639zwC4"
+    },
+    {
+      "id": 12,
+      "code": "012",
+      "name": "코멧 이불 압축팩, 5개입, 1개",
+      "price": 7990,
+      "discount_rate": 53,
+      "image_url": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/997610570099452-1bf5e072-945e-44ee-882c-59cb3ebdf3fb.jpg",
+      "url": "https://link.coupang.com/a/i2I5qoljzg"
+    },
+    {
+      "id": 11,
+      "code": "011",
+      "name": "살림백서 배수구클리너, 600g, 2개",
+      "price": 12000,
+      "discount_rate": 32,
+      "image_url": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/883204509015701-d8403fbd-c90a-444d-87d4-6713ee853bf0.jpg",
+      "url": "https://link.coupang.com/a/i2I3B4rLmS"
+    },
+    {
+      "id": 10,
+      "code": "010",
+      "name": "Hanil 온열 찜질기 블랙 레귤러 HP-3560B, 레귤러(60 x 35 cm)",
+      "price": 38900,
+      "discount_rate": 69,
+      "image_url": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/06/05/9/2/c0a66b6d-2e84-49f0-bfbe-3f011a43e031.jpg",
+      "url": "https://link.coupang.com/a/i2I110cO8i"
+    },
+    {
+      "id": 9,
+      "code": "009",
+      "name": "홈플래닛 무선 핸디 청소기, 화이트, WL05, WL05A, UC-H502",
+      "price": 27990,
+      "discount_rate": null,
+      "image_url": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/dd9e/045a9f8b72f1cb2a9050c3cd2833b8e7f4a4ea25d36981dc6e051188716e.jpg",
+      "url": "https://link.coupang.com/a/i2IZc6KjdI"
+    },
+    {
       "id": 8,
       "code": "008",
       "name": "코멧 홈 양면 극세사 솔리드 차렵이불",

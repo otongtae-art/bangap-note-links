@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": 8,
+      "code": "008",
+      "name": "코멧 홈 양면 극세사 솔리드 차렵이불",
+      "price": 19990,
+      "discount_rate": 58,
+      "image_url": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/3df9/874620176a8999be37066049feb4949ff9c6ec09671b313896a2df55a864.jpg",
+      "url": "https://link.coupang.com/a/i2rLphTzOe"
+    },
+    {
+      "id": 7,
+      "code": "007",
+      "name": "홈라인 벽걸이형 변기솔 청소솔 이중 브러쉬, 화이트, 1세트",
+      "price": 7900,
+      "discount_rate": 43,
+      "image_url": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/06/11/11/7/c32b3c1a-1a2f-4625-950f-a105302d30f8.jpg",
+      "url": "https://link.coupang.com/a/i2rwksLQcK"
+    },
+    {
+      "id": 6,
+      "code": "006",
+      "name": "코멧 국내생산 사계절 우레탄 문풍지 3M, 5개",
+      "price": 6010,
+      "discount_rate": 8,
+      "image_url": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/58738805704058-bde1e6de-a9b7-4418-b17e-b492e35d61c0.jpg",
+      "url": "https://link.coupang.com/a/i2ruIQMpu8"
+    },
+    {
+      "id": 5,
+      "code": "005",
+      "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh, SPE-B2DHWP01, 블랙",
+      "price": 8990,
+      "discount_rate": 69,
+      "image_url": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+      "url": "https://link.coupang.com/a/i2rHY8I2uG"
+    },
+    {
+      "id": 4,
+      "code": "004",
+      "name": "듀플렉스 빈토 듀얼미스트 무선 가습기, VT10, 화이트",
+      "price": 22800,
+      "discount_rate": 76,
+      "image_url": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/53816386980900-80f4448a-552c-41d6-8963-80b69bb317d5.jpg",
+      "url": "https://link.coupang.com/a/i2rpHtAGHc"
+    },
+    {
+      "id": 3,
+      "code": "003",
+      "name": "누아트 강력한 6중날 세탁소용 프리미엄 휴대용 LED 무선 보풀제거기, 화이트",
+      "price": 12800,
+      "discount_rate": 61,
+      "image_url": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/205816135523038-d617fccd-d516-4d25-8248-ca39a9fd66c4.jpg",
+      "url": "https://link.coupang.com/a/i2rnZafhg4"
+    },
+    {
       "id": 2,
       "code": "002",
       "name": "동서 한잔용 보리차, 1.5g, 100개입, 1개",

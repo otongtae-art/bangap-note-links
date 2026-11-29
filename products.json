@@ -1,130 +1,264 @@
 {
   "items": [
     {
+      "id": 20,
+      "code": "020",
+      "name": "벡셀 베이직 알카라인 건전지 AA 24개 + AAA 24개 콤보팩, 48개입, 1세트",
+      "price": 12940,
+      "original_price": 24800,
+      "discount_rate": 47,
+      "image_url": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/cdc3/48ccba3bb93b3e2d611ee0d79d6db0ac0c1bc9a902ffe785213d08a83492.jpg",
+      "url": "https://link.coupang.com/a/i324NTdhiC",
+      "keyword": "알카라인 건전지",
+      "notes": "48개입 12,940원 (개당 269원 꼴), 47% 할인 집 필수 쟁임템",
+      "score": 89.0
+    },
+    {
+      "id": 19,
+      "code": "019",
+      "name": "울샴푸 다운워시 본품, 800ml, 1개",
+      "price": 6820,
+      "original_price": 14500,
+      "discount_rate": 52,
+      "image_url": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/d9dc/a1e909b5c3c8a5297be7fae638d14b7bfca24d64620b589efc6e01332ae0.jpg",
+      "url": "https://link.coupang.com/a/i326vZfCxw",
+      "keyword": "패딩 전용 세제",
+      "notes": "겨울 패딩·다운점퍼 집에서 세탁하는 다운워시 52% 반값 특가",
+      "score": 91.0
+    },
+    {
+      "id": 18,
+      "code": "018",
+      "name": "키친아트 인덕션 다이아몬드 코팅 프라이팬, 1개, 28cm",
+      "price": 13900,
+      "original_price": 31900,
+      "discount_rate": 56,
+      "image_url": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/09/07/11/6/a0d185b4-930f-471d-ab15-2eabb43380f9.png",
+      "url": "https://link.coupang.com/a/i326gAEB6y",
+      "keyword": "인덕션 프라이팬",
+      "notes": "28cm 인덕션 다이아몬드 코팅 프라이팬 56% 할인 1만원 초반대",
+      "score": 88.0
+    },
+    {
+      "id": 17,
+      "code": "017",
+      "name": "글라스락 퍼플에디션 정사각 도어포켓 밀폐용기, 4개, 920ml",
+      "price": 21900,
+      "original_price": 53700,
+      "discount_rate": 59,
+      "image_url": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/d2f4/ac64b37d1214e2f5f70afbb600cf9834e7f38a0ff6a4999158eb67833edb.jpg",
+      "url": "https://link.coupang.com/a/i324yxCOpU",
+      "keyword": "밀폐용기",
+      "notes": "글라스락 유리 밀폐용기 920ml 4개입 59% 할인, 냉장고 정리 필수템",
+      "score": 90.0
+    },
+    {
+      "id": 16,
+      "code": "016",
+      "name": "라브아 퍼퓸 섬유유연제 화이트머스크앤앰버, 4L, 1개",
+      "price": 15000,
+      "original_price": 46000,
+      "discount_rate": 67,
+      "image_url": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/07/10/15/5/452f7a8e-1c08-4ece-bc8a-9a1ac0396669.png",
+      "url": "https://link.coupang.com/a/i3243pbQ7g",
+      "keyword": "퍼퓸 섬유유연제",
+      "notes": "니치향수급 화이트머스크 4L 대용량 67% 반값 이상 특가",
+      "score": 95.0
+    },
+    {
+      "id": 15,
+      "code": "015",
+      "name": "테팔 인덕션 티타늄 멜로디 냄비세트 2개, 버건디, 편수냄비 16cm + 양수냄비 20cm, 1세트",
+      "price": 49900,
+      "original_price": 217500,
+      "discount_rate": 77,
+      "image_url": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/64997357474850-2c17479b-2dd6-4001-9c7d-84c565249a6c.jpg",
+      "url": "https://link.coupang.com/a/i322ip8MhM",
+      "keyword": "인덕션 냄비세트",
+      "notes": "정가 21만원대 테팔 인덕션 티타늄 냄비 2종 세트 77% 역대급 핫딜",
+      "score": 98.0
+    },
+    {
       "id": 14,
       "code": "014",
       "name": "닥터룩스 LED 하이드로 파워 맥스 100 무선센서등, 혼합색상, 1개",
       "price": 44900,
+      "original_price": 48500,
       "discount_rate": 7,
       "image_url": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/10/23/18/1/6480e218-54c9-47c1-954b-505f014633af.jpg",
-      "url": "https://link.coupang.com/a/i2I8KmXoXY"
+      "url": "https://link.coupang.com/a/i2I8KmXoXY",
+      "keyword": "무선 센서등",
+      "notes": "현관·옷장·복도 공사 없이 붙이는 무선 LED 센서등",
+      "score": 70.0
     },
     {
       "id": 13,
       "code": "013",
       "name": "락앤락 메트로 머그 텀블러, 올드타운아이보리, 600ml, 1개",
       "price": 17950,
+      "original_price": 34700,
       "discount_rate": 48,
       "image_url": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/177223763839530-4f30f9b3-f15e-4f52-88f6-c39fb1963cca.jpg",
-      "url": "https://link.coupang.com/a/i2I639zwC4"
+      "url": "https://link.coupang.com/a/i2I639zwC4",
+      "keyword": "보온 텀블러",
+      "notes": "락앤락 600ml 감성 보온 텀블러 48% 반값 특가",
+      "score": 84.0
     },
     {
       "id": 12,
       "code": "012",
       "name": "코멧 이불 압축팩, 5개입, 1개",
       "price": 7990,
+      "original_price": 17000,
       "discount_rate": 53,
       "image_url": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/997610570099452-1bf5e072-945e-44ee-882c-59cb3ebdf3fb.jpg",
-      "url": "https://link.coupang.com/a/i2I5qoljzg"
+      "url": "https://link.coupang.com/a/i2I5qoljzg",
+      "keyword": "이불 압축팩",
+      "notes": "5개입 7천원대 53% 할인, 옷장 공간 3배 확보 겨울 패딩·이불 정리",
+      "score": 86.0
     },
     {
       "id": 11,
       "code": "011",
       "name": "살림백서 배수구클리너, 600g, 2개",
       "price": 12000,
+      "original_price": 17800,
       "discount_rate": 32,
       "image_url": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/883204509015701-d8403fbd-c90a-444d-87d4-6713ee853bf0.jpg",
-      "url": "https://link.coupang.com/a/i2I3B4rLmS"
+      "url": "https://link.coupang.com/a/i2I3B4rLmS",
+      "keyword": "배수구 클리너",
+      "notes": "붓고 기다리면 끝나는 배수구 악취·물때 해결 2개 세트",
+      "score": 76.0
     },
     {
       "id": 10,
       "code": "010",
       "name": "Hanil 온열 찜질기 블랙 레귤러 HP-3560B, 레귤러(60 x 35 cm)",
       "price": 38900,
+      "original_price": 129000,
       "discount_rate": 69,
       "image_url": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/06/05/9/2/c0a66b6d-2e84-49f0-bfbe-3f011a43e031.jpg",
-      "url": "https://link.coupang.com/a/i2I110cO8i"
+      "url": "https://link.coupang.com/a/i2I110cO8i",
+      "keyword": "온열 찜질기",
+      "notes": "정가 12만원대 온열 찜질기 69% 특가, 허리·어깨 겨울 피로회복",
+      "score": 92.0
     },
     {
       "id": 9,
       "code": "009",
       "name": "홈플래닛 무선 핸디 청소기, 화이트, WL05, WL05A, UC-H502",
       "price": 27990,
+      "original_price": 27990,
       "discount_rate": null,
       "image_url": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/dd9e/045a9f8b72f1cb2a9050c3cd2833b8e7f4a4ea25d36981dc6e051188716e.jpg",
-      "url": "https://link.coupang.com/a/i2IZc6KjdI"
+      "url": "https://link.coupang.com/a/i2IZc6KjdI",
+      "keyword": "미니 무선 청소기",
+      "notes": "차량·책상·자취방 틈새 먼지 10초 컷 무선 핸디 청소기",
+      "score": 78.0
     },
     {
       "id": 8,
       "code": "008",
       "name": "코멧 홈 양면 극세사 솔리드 차렵이불",
       "price": 19990,
+      "original_price": 47800,
       "discount_rate": 58,
       "image_url": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/3df9/874620176a8999be37066049feb4949ff9c6ec09671b313896a2df55a864.jpg",
-      "url": "https://link.coupang.com/a/i2rLphTzOe"
+      "url": "https://link.coupang.com/a/i2rLphTzOe",
+      "keyword": "극세사 이불",
+      "notes": "양면 극세사 차렵이불, 58% 할인 1만원대",
+      "score": 85.0
     },
     {
       "id": 7,
       "code": "007",
       "name": "홈라인 벽걸이형 변기솔 청소솔 이중 브러쉬, 화이트, 1세트",
       "price": 7900,
+      "original_price": 13900,
       "discount_rate": 43,
       "image_url": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/06/11/11/7/c32b3c1a-1a2f-4625-950f-a105302d30f8.jpg",
-      "url": "https://link.coupang.com/a/i2rwksLQcK"
+      "url": "https://link.coupang.com/a/i2rwksLQcK",
+      "keyword": "욕실 청소 솔",
+      "notes": "벽걸이형 이중 브러쉬, 욕실 틈새 청소 꿀템",
+      "score": 75.0
     },
     {
       "id": 6,
       "code": "006",
       "name": "코멧 국내생산 사계절 우레탄 문풍지 3M, 5개",
       "price": 6010,
+      "original_price": 6600,
       "discount_rate": 8,
       "image_url": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/58738805704058-bde1e6de-a9b7-4418-b17e-b492e35d61c0.jpg",
-      "url": "https://link.coupang.com/a/i2ruIQMpu8"
+      "url": "https://link.coupang.com/a/i2ruIQMpu8",
+      "keyword": "문풍지 바람막이",
+      "notes": "국내생산 3M x 5개입, 겨울 난방비 절약 필수템",
+      "score": 65.0
     },
     {
       "id": 5,
       "code": "005",
       "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh, SPE-B2DHWP01, 블랙",
       "price": 8990,
+      "original_price": 29660,
       "discount_rate": 69,
       "image_url": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
-      "url": "https://link.coupang.com/a/i2rHY8I2uG"
+      "url": "https://link.coupang.com/a/i2rHY8I2uG",
+      "keyword": "보조배터리 손난로",
+      "notes": "양면발열 손난로+5200mAh 보조배터리, 69% 할인",
+      "score": 90.0
     },
     {
       "id": 4,
       "code": "004",
       "name": "듀플렉스 빈토 듀얼미스트 무선 가습기, VT10, 화이트",
       "price": 22800,
+      "original_price": 97000,
       "discount_rate": 76,
       "image_url": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/53816386980900-80f4448a-552c-41d6-8963-80b69bb317d5.jpg",
-      "url": "https://link.coupang.com/a/i2rpHtAGHc"
+      "url": "https://link.coupang.com/a/i2rpHtAGHc",
+      "keyword": "무선 가습기",
+      "notes": "듀얼미스트 무선 가습기, 정가 대비 76% 할인",
+      "score": 95.0
     },
     {
       "id": 3,
       "code": "003",
       "name": "누아트 강력한 6중날 세탁소용 프리미엄 휴대용 LED 무선 보풀제거기, 화이트",
       "price": 12800,
+      "original_price": 32900,
       "discount_rate": 61,
       "image_url": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/205816135523038-d617fccd-d516-4d25-8248-ca39a9fd66c4.jpg",
-      "url": "https://link.coupang.com/a/i2rnZafhg4"
+      "url": "https://link.coupang.com/a/i2rnZafhg4",
+      "keyword": "충전식 보풀제거기",
+      "notes": "6중날 LED 무선, 겨울 니트·코트 보풀 10초 컷",
+      "score": 86.0
     },
     {
       "id": 2,
       "code": "002",
       "name": "동서 한잔용 보리차, 1.5g, 100개입, 1개",
       "price": 6250,
+      "original_price": 6250,
       "discount_rate": null,
       "image_url": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/62746689965934-a6a64e51-7430-4fb8-b8f1-ebbdb6413e10.jpg",
-      "url": "https://link.coupang.com/a/i2pIcqCytM"
+      "url": "https://link.coupang.com/a/i2pIcqCytM",
+      "keyword": "",
+      "notes": "",
+      "score": 60
     },
     {
       "id": 1,
       "code": "001",
       "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, S (67.5 x 180 cm)",
       "price": 25900,
+      "original_price": 74500,
       "discount_rate": 65,
       "image_url": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/8763/ce7500950a2aeb406682772ae23e468842d3e37373ba4adc6ceb527044b2.jpg",
-      "url": "https://link.coupang.com/a/i2pK6wMUlU"
+      "url": "https://link.coupang.com/a/i2pK6wMUlU",
+      "keyword": "",
+      "notes": "로켓배송, 극세사 원단",
+      "score": 50.0
     }
   ]
 }

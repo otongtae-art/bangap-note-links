@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "id": 73,
+      "code": "073",
+      "name": "신지모루 LED 8색 앰비언트 맥세이프 차량용 고속 무선충전 거치대, 블랙, M-Circle",
+      "price": 18900,
+      "original_price": 38900,
+      "discount_rate": 51,
+      "image_url": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/13730166830145-b4a5bb45-a246-46e1-b5b7-377af5407043.jpg",
+      "url": "https://link.coupang.com/a/jhu5vdojZI",
+      "keyword": "차량용 충전기",
+      "notes": "",
+      "score": 92.0
+    },
+    {
+      "id": 72,
+      "code": "072",
+      "name": "한평한뼘 무타공 욕실선반 일자형 정리대, 2개, 실버",
+      "price": 19900,
+      "original_price": 79600,
+      "discount_rate": 75,
+      "image_url": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/7eae/760e729b0906b6cc39f1bc50de0d979e8ff2bc5922dc0e50acfcdd9de8b0.png",
+      "url": "https://link.coupang.com/a/jhu4mZFn6i",
+      "keyword": "무타공 욕실 선반",
+      "notes": "",
+      "score": 92.0
+    },
+    {
+      "id": 71,
+      "code": "071",
+      "name": "누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트, Dual Hand Warmer",
+      "price": 17800,
+      "original_price": 39900,
+      "discount_rate": 55,
+      "image_url": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
+      "url": "https://link.coupang.com/a/jhu2QHwnzE",
+      "keyword": "충전식 손난로",
+      "notes": "",
+      "score": 92.0
+    },
+    {
+      "id": 70,
+      "code": "070",
+      "name": "국산 현관문 말발굽 무타공 자석 도어스토퍼, 그레이, 1개",
+      "price": 17900,
+      "original_price": 59000,
+      "discount_rate": 69,
+      "image_url": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/0232/15b8352ad969a5a27e74f7fd2fd1f9d89fd4e07efaea780edf0192d44c0a.jpg",
+      "url": "https://link.coupang.com/a/jhu1Ln1964",
+      "keyword": "도어스토퍼",
+      "notes": "",
+      "score": 92.0
+    },
+    {
+      "id": 69,
+      "code": "069",
+      "name": "필립스 무선 ENC노이즈캔슬링 블루투스 이어폰, TAT1109, 화이트",
+      "price": 19800,
+      "original_price": 99000,
+      "discount_rate": 80,
+      "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/f39b/d95e3c4b7abd45339f82293e8360e23050160d3ebee6ef5723b9b552f293.jpg",
+      "url": "https://link.coupang.com/a/jhuY7XxszY",
+      "keyword": "무선 이어폰",
+      "notes": "",
+      "score": 92.0
+    },
+    {
       "id": 68,
       "code": "068",
       "name": "필립스 휴대용 면도기, PQ206, 혼합색상",

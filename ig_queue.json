@@ -2,6 +2,54 @@
   "count": 39,
   "items": [
     {
+      "id": "ig-viral-100-ep100",
+      "product_id": 100,
+      "code": "100",
+      "video_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-100-ep100.mp4",
+      "cover_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-100-ep100.jpg",
+      "caption": "누르면 팝업되는 자석 드라이버 세트 ㄷㄷ\n\n작고 세밀한 가전제품을 수리할 때 수동 드라이버는 손가락이 아프고 나사를 잃어버리기 쉽습니다. 이번 제품은 원터치 팝업 케이스와 강력한 자력으로 편리함을 극대화했습니다.\n\n💬 팔로우 + 댓글에 '노트' 입력하시면 제품 링크 바로 DM 보내드려요 📩\n📌 반값노트 #100\n\n#전동드라이버 #샤오미드라이버 #공구추천 #아이디어제품 #생활꿀팁",
+      "source": "viral_3.0",
+      "match": {
+        "passed": true,
+        "verdict": "same",
+        "confidence": 0.99,
+        "by": "auto_viral_factory",
+        "reason": "케이스의 슬라이딩 구조, 24개의 비트 수납 형태(상단 6개 장비트 및 하단 3열 단비트 배열), 전동 드라이버 핸들의 L/R 일체형 버튼 및 상단 토크 조절 다이얼 디자인이 완전히 일치하는 동일 제품입니다."
+      }
+    },
+    {
+      "id": "ig-viral-101-ep101",
+      "product_id": 101,
+      "code": "101",
+      "video_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-101-ep101.mp4",
+      "cover_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-101-ep101.jpg",
+      "caption": "공구함 무게 절반으로 줄여주는 만능 소켓의 비밀 ㄷㄷ\n\n집에 있는 수많은 스패너와 렌치, 이제 종류별로 찾을 필요가 없습니다. 크기와 모양이 제각각인 볼트도 단 하나로 해결해 주는 신박한 공구가 있습니다.\n\n💬 팔로우 + 댓글에 '노트' 입력하시면 제품 링크 바로 DM 보내드려요 📩\n📌 반값노트 #101\n\n#만능소켓 #다용도렌치 #볼트조이기 #아이디어제품 #생활꿀팁",
+      "source": "viral_3.0",
+      "match": {
+        "passed": true,
+        "verdict": "same_design",
+        "confidence": 1.0,
+        "by": "auto_viral_factory",
+        "reason": "영상 속에서 사용되는 만능 소켓(Universal Socket Wrench)과 전동 드릴 어댑터 세트의 외형, 내부 핀 구조, 규격(7mm-19mm), 각인(CR-V) 등이 쇼핑몰 상품 사진의 제품과 완벽히 일치합니다."
+      }
+    },
+    {
+      "id": "ig-viral-102-ep102",
+      "product_id": 102,
+      "code": "102",
+      "video_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-102-ep102.mp4",
+      "cover_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-102-ep102.jpg",
+      "caption": "설거지가 극적으로 편해지는 주방의 치트키\n\n설거지나 손 씻을 때 매번 펌프를 누르기 귀찮았던 적 있으신가요. 감도 높은 센서로 불편함을 한 번에 날려버릴 수 있습니다.\n\n💬 팔로우 + 댓글에 '노트' 입력하시면 제품 링크 바로 DM 보내드려요 📩\n📌 반값노트 #102\n\n#자동디스펜서 #핸드워시 #주방템 #아이디어제품 #생활꿀팁",
+      "source": "viral_3.0",
+      "match": {
+        "passed": true,
+        "verdict": "same_design",
+        "confidence": 0.95,
+        "by": "auto_viral_factory",
+        "reason": "디자인, 상단 터치 버튼부, 인디케이터 LED 4단계 표시, 벽걸이 후크 구성 등 형태와 구조가 완전히 일치하나 색상만 다릅니다."
+      }
+    },
+    {
       "id": "ig-viral-074-ep74",
       "product_id": 74,
       "code": "074",

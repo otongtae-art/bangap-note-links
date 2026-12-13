@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": 101,
+      "code": "101",
+      "name": "핸픽스 만능소켓 다용도렌치",
+      "price": 6500,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://ads-partners.coupang.com/image1/GaTl4OynNE7Yag4CGWtJyNXZT7LM5XAqrTuRMhZloX4ZnURD6s4C97n9TAUOnDUAhDBqSKMdaq5AfEHVEjOf8fyCluVMDjKrqB6BDHPMi7APntf83ROXZ-9hFV5Rvw5HVHE6gpmZDLdLbwZMvJ7Vzy4QSbLZ9p2T3Q_PeJqpjs8f30YM8IKn1Nm6nFRTVvrDaPVxYkkSCkHuHOSq_p76e6_e5H-stnqn1eirfpdZ4rXyFKxdd9dbvlE9HglpXKTLMi9opIJW9eEvMwOhte8GyukJaEV9H9GOfnb17ja78PXf7QyYPFLUBee9X-SH3McLteyxMK9O-8gbFhz6Mgt6N9Pf6gW77cJFQl4JLQOcaQkyqKU2CD56n29aoq0DciNDG2Qr6BQu-AutnvuKkNHjeS6WisJ2Dntet72hgJQLhK4qNFC-JngIGxKp2updUUgPlDTMhIwvoRG6SqFrGmdmpuUnXpVIJjvc1Z0mVKUC2lMEPo5oP5ZgxCzbB6kTJ_SnrpEZNv0kaXWiZvTV--26Y4LdQUxkx_fasLqA8P0=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=1895983636&itemId=3221001583&vendorItemId=71208267770&traceid=V0-153-ad82de559d14739e&requestid=20261214003157712121378297&token=31850C%7CMIXED&pt=0&slot=6",
+      "keyword": "만능 소켓 렌치",
+      "notes": "",
+      "score": 60
+    },
+    {
       "id": 100,
       "code": "100",
       "name": "샤오미 전동드라이버 미지아 드라이버 24종 세트",

@@ -282,6 +282,22 @@
       }
     },
     {
+      "id": "ig-viral-100-ep100",
+      "product_id": 100,
+      "code": "100",
+      "video_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-100-ep100.mp4",
+      "cover_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-100-ep100.jpg",
+      "caption": "누르면 팝업되는 자석 드라이버 세트 ㄷㄷ\n\n작고 세밀한 가전제품을 수리할 때 수동 드라이버는 손가락이 아프고 나사를 잃어버리기 쉽습니다. 이번 제품은 원터치 팝업 케이스와 강력한 자력으로 편리함을 극대화했습니다.\n\n💬 팔로우 + 댓글에 '노트' 입력하시면 제품 링크 바로 DM 보내드려요 📩\n📌 반값노트 #100\n\n#전동드라이버 #샤오미드라이버 #공구추천 #아이디어제품 #생활꿀팁",
+      "source": "viral_3.0",
+      "match": {
+        "passed": true,
+        "verdict": "same",
+        "confidence": 0.99,
+        "by": "auto_viral_factory",
+        "reason": "케이스의 슬라이딩 구조, 24개의 비트 수납 형태(상단 6개 장비트 및 하단 3열 단비트 배열), 전동 드라이버 핸들의 L/R 일체형 버튼 및 상단 토크 조절 다이얼 디자인이 완전히 일치하는 동일 제품입니다."
+      }
+    },
+    {
       "id": "ig-viral-077-ep77",
       "product_id": 77,
       "code": "077",
@@ -299,22 +315,6 @@
         "video_product": "직사각형 형태의 블랙 휴대용 타이어 공기압 주입기 (디지털 디스플레이 및 버튼 탑재)",
         "query": "휴대용 차량용 타이어 공기주입기",
         "product_name": "아우리넥스 휴대용 셀프 타이어 공기압 주입기, 블랙, 1개"
-      }
-    },
-    {
-      "id": "ig-viral-100-ep100",
-      "product_id": 100,
-      "code": "100",
-      "video_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-100-ep100.mp4",
-      "cover_url": "https://otongtae-art.github.io/bangap-note-links/reels/ig-viral-100-ep100.jpg",
-      "caption": "누르면 팝업되는 자석 드라이버 세트 ㄷㄷ\n\n작고 세밀한 가전제품을 수리할 때 수동 드라이버는 손가락이 아프고 나사를 잃어버리기 쉽습니다. 이번 제품은 원터치 팝업 케이스와 강력한 자력으로 편리함을 극대화했습니다.\n\n💬 팔로우 + 댓글에 '노트' 입력하시면 제품 링크 바로 DM 보내드려요 📩\n📌 반값노트 #100\n\n#전동드라이버 #샤오미드라이버 #공구추천 #아이디어제품 #생활꿀팁",
-      "source": "viral_3.0",
-      "match": {
-        "passed": true,
-        "verdict": "same",
-        "confidence": 0.99,
-        "by": "auto_viral_factory",
-        "reason": "케이스의 슬라이딩 구조, 24개의 비트 수납 형태(상단 6개 장비트 및 하단 3열 단비트 배열), 전동 드라이버 핸들의 L/R 일체형 버튼 및 상단 토크 조절 다이얼 디자인이 완전히 일치하는 동일 제품입니다."
       }
     },
     {

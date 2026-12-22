@@ -1,6 +1,110 @@
 {
   "items": [
     {
+      "id": 186,
+      "code": "186",
+      "name": "피지오겔 데일리 모이스쳐 테라피 페이셜 크림",
+      "price": 21880,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://img1c.coupangcdn.com/image/retail/images/300735434372872-0555c2cb-b5a5-4a98-ae97-2301028f02ba.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=6492007298&itemId=14692254&vendorItemId=3002041112&traceid=V0-143-eb2821742fa4b493&pt=0&slot=10",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 185,
+      "code": "185",
+      "name": "[기모 부츠컷] 여성 세미 부츠컷 스판바지 에이플심플 겨울기모바지 44, 55, 66, 77, 88, 99 빅사이즈까지",
+      "price": 15900,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://img4a.coupangcdn.com/image/vendor_inventory/7014/7cde390ebfdef557f6e2d1674cea8db2c8163cea2621aa2ee1c6b9fb541e.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=7660527935&itemId=24169943850&vendorItemId=91329595366&traceid=V0-143-6c76b3e2d013080f&pt=0&slot=9",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 184,
+      "code": "184",
+      "name": "에스트라 아토베리어365 크림 플러스",
+      "price": 27900,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://img4c.coupangcdn.com/image/retail/images/955083884438865-364ff482-1d92-43b5-b230-a8f3aea794d3.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8330725092&itemId=23021736099&vendorItemId=79923886105&traceid=V0-143-27817cae80fe9bc8&pt=0&slot=8",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 183,
+      "code": "183",
+      "name": "나랑드사이다 제로",
+      "price": 16960,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://image4.coupangcdn.com/image/retail/images/1831921378720385-7d06ecfd-d65f-4d8d-9887-39b63540b341.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8180059688&itemId=21498094150&vendorItemId=90052113131&traceid=V0-143-3f66fbc6d8ff1f89&pt=0&slot=7",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 182,
+      "code": "182",
+      "name": "가그린 제로 구강청결제",
+      "price": 14100,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://image14.coupangcdn.com/image/retail/images/99578859568325-e11ac827-3f41-4db5-9832-c243d5549187.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=6671243928&itemId=19026712612&vendorItemId=3073291162&traceid=V0-143-3944ba2be632484c&pt=0&slot=6",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 181,
+      "code": "181",
+      "name": "코멧 뽑아쓰는 분리수거 배접 비닐봉투",
+      "price": 12690,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://image3.coupangcdn.com/image/retail/images/2192781495190-824c4757-6f4e-4b9d-a9a1-55eecdff3441.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8350616562&itemId=26240697425&vendorItemId=93219373249&traceid=V0-143-1bceaf9322725bf6&pt=0&slot=4",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 180,
+      "code": "180",
+      "name": "센카 퍼펙트 휩 프레시 클렌징 폼",
+      "price": 17900,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://img2c.coupangcdn.com/image/retail/images/649404505332720-51a60066-9e61-43ac-b120-a1f24ba094c9.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8610798007&itemId=19459667881&vendorItemId=85656229794&traceid=V0-143-fbbe9c521bb3d5ed&pt=0&slot=2",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
+      "id": 179,
+      "code": "179",
+      "name": "KitKat F1 초콜릿 3p",
+      "price": 11940,
+      "original_price": null,
+      "discount_rate": null,
+      "image_url": "https://image9.coupangcdn.com/image/retail/images/43977781-93dc-41b3-ba16-050ecbec39eb14082933304488015757.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9769483950&itemId=29259366970&vendorItemId=96177250419&traceid=V0-143-2ff24150a044c8b5&pt=0&slot=1",
+      "keyword": "",
+      "notes": "",
+      "score": 35.0
+    },
+    {
       "id": 178,
       "code": "178",
       "name": "탐사 락스",
@@ -115,7 +219,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9529283744&itemId=28416286479&vendorItemId=96183882419&traceid=V0-153-46c64af2ab19e458&requestid=20261214212356169269310559&token=31850C%7CMIXED&pt=0&slot=6",
       "keyword": "접이식 폴딩카트 쇼핑카트",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 169,
@@ -128,7 +232,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=4328704091&itemId=5049773833&vendorItemId=95407566841&traceid=V0-153-10b1b99373dbf271&clickBeacon=eecaa5d0-f7b7-11f1-8516-d329cdf80112%7E3&requestid=20261214211438180135647663&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "디지털 계량스푼 전자저울",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 168,
@@ -141,7 +245,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9562585776&itemId=28537120082&vendorItemId=95523394746&traceid=V0-153-803b6c3f30d2d225&requestid=20261214211305433079846041&token=31850C%7CMIXED&pt=0&slot=8",
       "keyword": "싱크대 실리콘 물막이 배수 매트",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 167,
@@ -154,7 +258,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9107546409&itemId=26778182651&vendorItemId=93748839022&traceid=V0-153-2184c0299674894d&clickBeacon=bfdaeba0-f7b6-11f1-87a3-3148d97711bc%7E3&requestid=20261214210609947269315341&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "미니 무선 충전 전기톱",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 166,
@@ -167,7 +271,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9578966035&itemId=28592670821&vendorItemId=95533580595&traceid=V0-153-341d8b64e7c612ab&clickBeacon=a62c4ac0-fca5-11f1-be2c-bc393c7f4166%7E3&requestid=20261221034621230084332448&token=31850C%7CMIXED&pt=1&slot=4",
       "keyword": "차량용 컵홀더 확장 트레이",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 165,
@@ -180,7 +284,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9232577287&itemId=27292904645&vendorItemId=94259500895&traceid=V0-153-69be158f2439b08c&requestid=20261221033449473108267868&token=31850C%7CMIXED&pt=0&slot=6",
       "keyword": "스마트 센서 자동 휴지통",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 164,
@@ -193,7 +297,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9022182927&itemId=26455262965&vendorItemId=93430644010&traceid=V0-153-bb21e23ff18ea65b&requestid=20261221050920120140581543&token=31850C%7CGM&pt=0&slot=4",
       "keyword": "펜형 무선 전동 드라이버 충전식",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 163,
@@ -206,7 +310,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8524370181&itemId=24680099527&vendorItemId=91690124389&traceid=V0-153-1ca8a35e14ab0f09&requestid=20261221050654582185606720&token=31850C%7CMIXED&pt=0&slot=6",
       "keyword": "무선 핸드믹서 전동 휘핑기",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 162,
@@ -219,7 +323,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9650411937&itemId=28843763289&vendorItemId=95777804224&traceid=V0-153-1df89828ae52ba43&clickBeacon=c20b4c40-fcb0-11f1-b46b-5aece67fb91b%7E3&requestid=20261221050552466084339314&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "현관 자석 방충망 커튼",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 161,
@@ -232,7 +336,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9782979625&itemId=29288780956&vendorItemId=96205057221&traceid=V0-153-81e4967909d34a36&clickBeacon=61aae770-fcb0-11f1-a835-e8e1da6ec9cd%7E3&requestid=20261221050310761219959995&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "진공 압축 여행 백팩",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 160,
@@ -245,7 +349,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9845073264&itemId=29490347662&vendorItemId=96398177862&traceid=V0-153-d8c7153b298e4f81&requestid=20261221050133797119987688&token=31850C%7CMIXED&pt=0&slot=3",
       "keyword": "USB 전기 발난로 발워머",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 159,
@@ -258,7 +362,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9880181022&itemId=29601834171&vendorItemId=96505062503&traceid=V0-153-25342753bde3fe74&requestid=20261221050028889082841549&token=31850C%7CMIXED&pt=0&slot=6",
       "keyword": "접이식 침대 노트북 좌식 테이블",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 158,
@@ -271,7 +375,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9842828552&itemId=29483508439&vendorItemId=96435280339&traceid=V0-153-57092c570f28a277&clickBeacon=c020fde0-fcaf-11f1-a95c-db3a399dbaac%7E3&requestid=20261221045839745140588094&token=31850C%7CMIXED&pt=1&slot=4",
       "keyword": "전동 손톱깎이 자동 손톱 연마기",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 157,
@@ -284,7 +388,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9788962547&itemId=29308501928&vendorItemId=96138548426&traceid=V0-153-a256919a5dd11f78&clickBeacon=15082e10-fcaf-11f1-a541-2227d9e9d57f%7E3&requestid=20261221045352697298964468&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "차량용 접이식 트렁크 정리함",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 156,
@@ -297,7 +401,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9683339352&itemId=28956877315&vendorItemId=95887252621&traceid=V0-153-f57a85eabe6ec788&clickBeacon=f03aa400-fcae-11f1-adcc-480dd54f4a58%7E3&requestid=20261221045250945041681726&token=31850C%7CMIXED&pt=1&slot=3",
       "keyword": "스마트 핑거봇 스위치 자동 버튼",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 155,
@@ -310,7 +414,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=6822077630&itemId=24728939503&vendorItemId=91737919339&traceid=V0-153-a15da3c68890c6c5&clickBeacon=a5b68f70-fcae-11f1-a68d-7e75978cb47a%7E3&requestid=20261221045045925005144795&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "휴대용 캠핑 샤워기 무선 워터펌프",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 154,
@@ -323,7 +427,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9767104338&itemId=29233572496&vendorItemId=96277856923&traceid=V0-153-5d86eab7ac6f3bbc&clickBeacon=7d8bd0a0-fcae-11f1-9733-b5d9edff9a7d%7E3&requestid=20261221044938535119989514&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "1080도 회전 세면대 수전 필터",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 153,
@@ -336,7 +440,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9866551707&itemId=29554592844&vendorItemId=96460029304&traceid=V0-153-20036176d9970867&requestid=20261221044753881082846437&token=31850C%7CMIXED&pt=0&slot=6",
       "keyword": "휴대용 무선 미니 믹서기 텀블러",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 152,
@@ -349,7 +453,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9673667854&itemId=28924499443&vendorItemId=96233905814&traceid=V0-153-9ce0902937a7cc47&requestid=20261221044543186108267661&token=31850C%7CGM&pt=0&slot=6",
       "keyword": "충전식 히팅 뷰러 속눈썹 고데기",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 151,
@@ -362,7 +466,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9755062317&itemId=29208290638&vendorItemId=96366760029&traceid=V0-153-4fd81da28cb85433&requestid=20261221043921452277703676&token=31850C%7CMIXED&pt=0&slot=7",
       "keyword": "실리콘 얼음 페이스 롤러 붓기제거",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 150,
@@ -375,7 +479,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9581903094&itemId=28602373827&vendorItemId=95545951019&traceid=V0-153-71b2efa6a931aa86&clickBeacon=b21a5280-fcac-11f1-b12c-dfb48f162416%7E3&requestid=20261221043647715194709237&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "미러 LED 디지털 탁상시계",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 149,
@@ -388,7 +492,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9568923229&itemId=28559442099&vendorItemId=95415387188&traceid=V0-153-5b54604aff14335d&requestid=20261221043027046005149604&token=31850C%7CMIXED&pt=0&slot=10",
       "keyword": "만두 빚는 기계 자동 만두틀",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 148,
@@ -401,7 +505,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8874008319&itemId=25894040662&vendorItemId=95035305097&traceid=V0-153-4e572de7727357c1&requestid=20261221042814432179186362&token=31850C%7CMIXED&pt=0&slot=2",
       "keyword": "미니 포토프린터 감열식 휴대용",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 147,
@@ -414,7 +518,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9210810848&itemId=27208816164&vendorItemId=92673196064&traceid=V0-153-d36aec2b940a22d0&requestid=20261221042638457082844426&token=31850C%7CGM&pt=0&slot=2",
       "keyword": "전동 메이크업 브러쉬 세척기",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 146,
@@ -427,7 +531,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9826362762&itemId=29431362369&vendorItemId=96341141497&traceid=V0-153-f3e6988225145992&clickBeacon=19a6b940-fcab-11f1-964e-b745b37cfa60%7E3&requestid=20261221042522405082842327&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "롤업 실리콘 식기건조대 싱크대",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 145,
@@ -440,7 +544,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8423934804&itemId=24368875500&vendorItemId=91371634763&traceid=V0-153-6af5b93e3cca0068&clickBeacon=1b906410-f709-11f1-82da-b43a8fdc1e93%7E3&requestid=20261214002311339091780885&token=31850C%7CMIXED&pt=1&slot=4",
       "keyword": "자석 팔찌 공구",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 144,
@@ -453,7 +557,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9873225642&itemId=29578019940&vendorItemId=96482414674&traceid=V0-153-3eece2f023e3da86&requestid=20261214000342011088565587&token=31850C%7CGM&pt=0&slot=5",
       "keyword": "무선 차량용 타이어 공기주입기",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 143,
@@ -466,7 +570,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9873087725&itemId=29577493817&vendorItemId=96481907048&traceid=V0-153-5da5ef2363ac0fd0&requestid=20261221034736671164736316&token=31850C%7CMIXED&pt=0&slot=4",
       "keyword": "2단 신발 정리대 공간절약",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 142,
@@ -479,7 +583,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9766955084&itemId=28878717349&vendorItemId=96152056319&traceid=V0-153-dbeb8a119a7c6d68&clickBeacon=42a63bf0-fca5-11f1-b812-f9fa2faa08f2%7E3&requestid=20261221034334247030744004&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "자동 진공 밀폐용기 원두 보관통",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 141,
@@ -492,7 +596,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9682162928&itemId=28953046278&vendorItemId=95883562117&traceid=V0-153-01ba876fc5121fea&requestid=20261221033944990274821883&token=31850C%7CGM&pt=0&slot=7",
       "keyword": "자석 케이블 홀더 선정리 클립",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 140,
@@ -505,7 +609,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8607501136&itemId=29205962400&vendorItemId=96155266171&traceid=V0-153-0c9871f2051735ab&clickBeacon=8c5b5d30-fca4-11f1-9e8c-8db60a383761%7E3&requestid=20261221033828420294399658&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "차량용 우산형 햇빛가리개",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 139,
@@ -518,7 +622,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8276935584&itemId=26576680004&vendorItemId=91817487380&traceid=V0-153-cbe405ecbe3c106f&pt=0&requestid=20261221031135813010862403&slot=1",
       "keyword": "냉장고 음료수 자동 밀림 정리대 푸셔",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 138,
@@ -531,7 +635,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9627559281&itemId=28753887481&vendorItemId=96186140220&traceid=V0-153-31e7c169d871c66d&clickBeacon=337a5f90-fca4-11f1-9e1e-f44556e05fd5%7E3&requestid=20261221033559273119984231&token=31850C%7CMIXED&pt=1&slot=3",
       "keyword": "무선 전동 커피 그라인더 휴대용",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 137,
@@ -544,7 +648,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8500675505&itemId=24607277479&vendorItemId=91618653339&traceid=V0-153-5ccdd5d42a46ebb8&clickBeacon=d88e28a0-fca3-11f1-b48a-c976ef3ef043%7E3&requestid=20261221033326752041684119&token=31850C%7CMIXED&pt=1&slot=4",
       "keyword": "맥세이프 접이식 포켓 삼각대",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 136,
@@ -557,7 +661,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9784200563&itemId=29293127717&vendorItemId=96226949818&traceid=V0-153-1349c337c8cbc20e&clickBeacon=a2f9e170-fca3-11f1-8420-ebdede39fdfb%7E3&requestid=20261221033156800164734105&token=31850C%7CMIXED&pt=1&slot=4",
       "keyword": "오일 스프레이 분무기 에어프라이어",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 135,
@@ -570,7 +674,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8440345785&itemId=24414221397&vendorItemId=94105580325&traceid=V0-153-eb27b4b06a199e7c&requestid=20261221030648195294392376&token=31850C%7CGM&pt=0&slot=3",
       "keyword": "초소형 미니 전동 에어펌프 압축팩",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 134,
@@ -583,7 +687,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9858830920&itemId=29528267053&vendorItemId=96434687541&traceid=V0-153-55d784f4328273d1&clickBeacon=7f837fc0-fc9f-11f1-b95d-11f2af4b42d9%7E3&requestid=20261221030219378283197843&token=31850C%7CMIXED&pt=1&slot=2",
       "keyword": "자동 교반 머그컵 자석 믹서컵",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 133,
@@ -596,7 +700,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9841048284&itemId=29478230604&vendorItemId=96386490199&traceid=V0-153-ee14e8a714be7e8d&clickBeacon=7a12c590-fca5-11f1-afd9-356c9096a8f8%7E3&requestid=20261221034507214030746256&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "자동 먼지제거 강화유리 부착 가이드",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 132,
@@ -609,7 +713,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9688233508&itemId=28974205377&vendorItemId=95903832336&traceid=V0-153-e68bef343381e15a&requestid=20261221034112763175911674&token=31850C%7CMIXED&pt=0&slot=6",
       "keyword": "휴대용 무선 구강세정기 물치실",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 131,
@@ -622,7 +726,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=7600456759&itemId=20104351697&vendorItemId=87199370695&traceid=V0-153-8448dc75691abe75&clickBeacon=80e36110-fca3-11f1-a1b8-5e69e184df52%7E3&requestid=20261221033059648283196283&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "접이식 블루투스 키보드 터치패드",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 130,
@@ -635,7 +739,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8605049780&itemId=24954003781&vendorItemId=91960330889&traceid=V0-153-0045781f1d08420c&clickBeacon=6170b080-fca3-11f1-88d3-451be542494b%7E3&requestid=20261221033006915283194706&token=31850C%7CMIXED&pt=1&slot=1",
       "keyword": "카드형 위치추적기 지갑 스마트태그",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 129,
@@ -648,7 +752,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8555929766&itemId=24776190485&vendorItemId=91784217769&traceid=V0-153-f95beb33536eb48c&requestid=20261221032847757219954661&token=31850C%7CMIXED&pt=0&slot=5",
       "keyword": "모니터 라이트바 스크린바 LED",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 128,
@@ -661,7 +765,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=9878164216&itemId=29595420120&vendorItemId=96499043305&traceid=V0-153-d264f158a41dfa99&requestid=20261221032659862179182108&token=31850C%7CMIXED&pt=0&slot=5",
       "keyword": "전동 과일 감자 껍질깎이 자동 필러",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 127,
@@ -674,7 +778,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8879884530&itemId=29202862494&vendorItemId=96123130353&traceid=V0-153-d47f58475bc56b3e&clickBeacon=956bd690-fca2-11f1-bbf2-8094b4260721%7E3&requestid=20261221032424587010869751&token=31850C%7CMIXED&pt=1&slot=3",
       "keyword": "접이식 맥세이프 3in1 무선충전기",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 126,
@@ -687,7 +791,7 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9588604&subid=bangapnote&pageKey=8795521670&itemId=25605333067&vendorItemId=90740117288&traceid=V0-153-393b7c122ef3a19f&requestid=20261221032205741041683439&token=31850C%7CMIXED&pt=0&slot=8",
       "keyword": "원터치 누르는 얼음틀 아이스 트레이",
       "notes": "",
-      "score": 60
+      "score": 60.0
     },
     {
       "id": 125,

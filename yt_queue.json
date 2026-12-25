@@ -1,6 +1,26 @@
 {
   "pending": [
     {
+      "ep": "lh01_microwave",
+      "code": "LH01",
+      "title": "전자레인지 찌든때 1분 만에 싹 녹이는 법 (수세미 절대 금지)",
+      "description": "전자레인지 찌든때 1분 만에 싹 녹이는 법!\n물 반 컵 + 식초 2스푼 넣고 3분 돌린 뒤 1분만 증기로 뜸 들이면 키친타월로 쓱 닦입니다.\n\n#생활꿀팁 #청소꿀팁 #자취꿀팁 #살림노하우 #전자레인지청소 #반값노트 #shorts",
+      "pinned_comment": "식초 냄새가 싫으시면 레몬 한 조각이나 소주 반 잔을 넣고 돌리셔도 살균+탈취까지 한 번에 됩니다! 주말 대청소 때 써먹으실 분들은 저장해두세요 🙌",
+      "tags": [
+        "생활꿀팁",
+        "청소꿀팁",
+        "자취꿀팁",
+        "살림노하우",
+        "전자레인지청소",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh01_microwave.mp4",
+      "thumb": "reels/lh01_microwave.jpg",
+      "match_verified": true
+    },
+    {
       "ep": "v4_top3_01",
       "code": "154",
       "title": "처음엔 '굳이?' 했다가 없으면 불안한 욕실 꿀템 TOP 3",
@@ -20,6 +40,26 @@
       "match_verdict": "same_design",
       "match_confidence": 0.95,
       "format": "v45_top3"
+    },
+    {
+      "ep": "lh02_stain",
+      "code": "LH02",
+      "title": "흰 옷 김칫국물 30초 만에 지우는 법 (물티슈로 문지르면 망함)",
+      "description": "흰 옷에 김칫국물 튀었을 때 물티슈로 문지르면 섬유 속으로 더 번집니다!\n주방세제 1방울 + 베이킹소다 톡톡 두드린 뒤 무조건 찬물로 헹궈주세요.\n\n#생활꿀팁 #세탁꿀팁 #얼룩제거 #자취꿀팁 #살림노하우 #반값노트 #shorts",
+      "pinned_comment": "핵심은 무조건 '찬물'입니다! 뜨거운 물을 쓰면 단백질·색소가 옷감에 굳어버리니 꼭 찬물로 헹궈주세요 🙌",
+      "tags": [
+        "생활꿀팁",
+        "세탁꿀팁",
+        "얼룩제거",
+        "자취꿀팁",
+        "살림노하우",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh02_stain.mp4",
+      "thumb": "reels/lh02_stain.jpg",
+      "match_verified": true
     },
     {
       "ep": "v4_top3_02",
@@ -43,6 +83,26 @@
       "format": "v45_top3"
     },
     {
+      "ep": "lh04_fridge",
+      "code": "LH04",
+      "title": "냉장고 김치·반찬 묵은 냄새 0원으로 싹 없애는 법",
+      "description": "탈취제 살 필요 없이 바싹 말린 커피 찌꺼기나 먹다 남은 식빵 한 장(호일에 구멍)만 넣어두면 하룻밤 만에 냉장고 악취가 싹 사라집니다!\n\n#생활꿀팁 #냉장고청소 #냉장고냄새제거 #자취꿀팁 #살림노하우 #반값노트 #shorts",
+      "pinned_comment": "커피 찌꺼기는 물기가 남으면 곰팡이가 필 수 있으니 꼭 바싹 말려서 넣어주세요! 소주 뚜껑을 열어두는 것도 효과 만점입니다 🙌",
+      "tags": [
+        "생활꿀팁",
+        "냉장고청소",
+        "냉장고냄새제거",
+        "자취꿀팁",
+        "살림노하우",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh04_fridge.mp4",
+      "thumb": "reels/lh04_fridge.jpg",
+      "match_verified": true
+    },
+    {
       "ep": "v4_top3_03",
       "code": "117",
       "title": "요리 똥손도 10분 컷 만드는 주방 치트키 TOP 3",
@@ -62,6 +122,26 @@
       "match_verdict": "same_design",
       "match_confidence": 0.95,
       "format": "v45_top3"
+    },
+    {
+      "ep": "lh05_drain",
+      "code": "LH05",
+      "title": "막힌 싱크대 배수구 독한 약품 없이 30초 만에 뚫는 법",
+      "description": "독한 배수구 약품 대신 베이킹소다 반 컵 + 식초 1컵 붓고 5분 뒤 뜨거운 물 한 주전자만 부어주면 막힘과 악취가 한 번에 싹 내려갑니다!\n\n#생활꿀팁 #싱크대막힘 #배수구청소 #자취꿀팁 #살림노하우 #반값노트 #shorts",
+      "pinned_comment": "한 달에 한 번만 이렇게 관리해줘도 싱크대 기름때 막힘이랑 하수구 냄새가 아예 안 올라옵니다! 자취생 친구한테 공유해두세요 🙌",
+      "tags": [
+        "생활꿀팁",
+        "싱크대막힘",
+        "배수구청소",
+        "자취꿀팁",
+        "살림노하우",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh05_drain.mp4",
+      "thumb": "reels/lh05_drain.jpg",
+      "match_verified": true
     },
     {
       "ep": "v4_top3_04",

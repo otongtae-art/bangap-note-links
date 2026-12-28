@@ -1,0 +1,65 @@
+name: Cloud YouTube 24/7 Publisher (Unlimited Public Autopilot)
+
+on:
+  schedule:
+    # 3x off-peak crons (guarded by last_upload_date so max 1 run/day actually uploads 3 slots)
+    - cron: '13 6 * * *'
+    - cron: '43 7 * * *'
+    - cron: '19 10 * * *'
+  workflow_dispatch:
+    inputs:
+      max_upload:
+        description: '회당 최대 예약 업로드 편수'
+        required: false
+        default: '3'
+      force:
+        description: '강제 업로드 여부'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yt-cloud-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-youtube-queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout bangap-note-links
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install YouTube API client
+        run: pip install --upgrade pip && pip install google-api-python-client google-auth-oauthlib
+
+      - name: Upload & Schedule Pre-rendered Shorts on YouTube
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          MAX_UP="${{ github.event.inputs.max_upload || '3' }}"
+          EXTRA=""
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            EXTRA="--force"
+          fi
+          python -u scripts/cloud_yt_publisher.py --pages-dir . --max-upload "$MAX_UP" $EXTRA
+
+      - name: Push updated yt_queue.json
+        run: |
+          git config user.name "bangap-note-bot"
+          git config user.email "otongtae@gmail.com"
+          git add yt_queue.json
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(cloud): mark scheduled YouTube shorts done in yt_queue.json"
+            git push origin main
+          else
+            echo "No queue changes"
+          fi

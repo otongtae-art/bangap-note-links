@@ -1,0 +1,40 @@
+name: Auto Publish Instagram Reels (Unlimited Public Autopilot)
+
+on:
+  schedule:
+    # 슬롯 1: 실제 발행 KST 10~12시쯤 (5.5h 간격 · 하루 2편 상한 가드)
+    - cron: "7 21 * * *"
+    - cron: "17 22 * * *"
+    - cron: "23 23 * * *"
+    # 슬롯 2: 실제 발행 KST 19~22시쯤
+    - cron: "7 3 * * *"
+    - cron: "17 4 * * *"
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: ig-reels-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout bangap-note-links
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install --upgrade pip && pip install requests pyyaml python-dotenv
+
+      - name: Publish next verified Reel directly via Instagram Graph API
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: "17841412611365459"
+          ALLOW_ANY_HOUR: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: python -u scripts/cloud_ig_publisher.py

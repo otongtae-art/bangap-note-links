@@ -1,67 +1,6 @@
 {
   "pending": [
     {
-      "ep": "lh01_microwave",
-      "code": "LH01",
-      "title": "전자레인지 찌든때 1분 만에 싹 녹이는 법 (수세미 절대 금지)",
-      "description": "전자레인지 찌든때 1분 만에 싹 녹이는 법!\n물 반 컵 + 식초 2스푼 넣고 3분 돌린 뒤 1분만 증기로 뜸 들이면 키친타월로 쓱 닦입니다.\n\n#생활꿀팁 #청소꿀팁 #자취꿀팁 #살림노하우 #전자레인지청소 #반값노트 #shorts",
-      "pinned_comment": "식초 냄새가 싫으시면 레몬 한 조각이나 소주 반 잔을 넣고 돌리셔도 살균+탈취까지 한 번에 됩니다! 주말 대청소 때 써먹으실 분들은 저장해두세요 🙌",
-      "tags": [
-        "생활꿀팁",
-        "청소꿀팁",
-        "자취꿀팁",
-        "살림노하우",
-        "전자레인지청소",
-        "반값노트",
-        "shorts"
-      ],
-      "format": "v45_lifehack_magnet",
-      "mp4": "reels/lh01_microwave.mp4",
-      "thumb": "reels/lh01_microwave.jpg",
-      "match_verified": true
-    },
-    {
-      "ep": "v4_top3_01",
-      "code": "154",
-      "title": "처음엔 '굳이?' 했다가 없으면 불안한 욕실 꿀템 TOP 3",
-      "description": "처음엔 '굳이?' 했다가 없으면 불안한 욕실 꿀템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 1080도 회전 워터탭 (#154) → https://bangap-note.vercel.app/?q=154\n2. 자동 치약짜개 칫솔걸이 (#113) → https://bangap-note.vercel.app/?q=113\n3. 휴대용 무선 구강세정기 (#132) → https://bangap-note.vercel.app/?q=132\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
-      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 1080도 회전 워터탭 (#154) → https://bangap-note.vercel.app/?q=154\n2. 자동 치약짜개 칫솔걸이 (#113) → https://bangap-note.vercel.app/?q=113\n3. 휴대용 무선 구강세정기 (#132) → https://bangap-note.vercel.app/?q=132",
-      "tags": [
-        "자취꿀템",
-        "살림꿀템",
-        "생활꿀템",
-        "아이디어템",
-        "반값노트",
-        "shorts"
-      ],
-      "mp4": "reels/v4_top3_01.mp4",
-      "thumb": "reels/v4_top3_01.jpg",
-      "match_verified": true,
-      "match_verdict": "same_design",
-      "match_confidence": 0.95,
-      "format": "v45_top3"
-    },
-    {
-      "ep": "lh02_stain",
-      "code": "LH02",
-      "title": "흰 옷 김칫국물 30초 만에 지우는 법 (물티슈로 문지르면 망함)",
-      "description": "흰 옷에 김칫국물 튀었을 때 물티슈로 문지르면 섬유 속으로 더 번집니다!\n주방세제 1방울 + 베이킹소다 톡톡 두드린 뒤 무조건 찬물로 헹궈주세요.\n\n#생활꿀팁 #세탁꿀팁 #얼룩제거 #자취꿀팁 #살림노하우 #반값노트 #shorts",
-      "pinned_comment": "핵심은 무조건 '찬물'입니다! 뜨거운 물을 쓰면 단백질·색소가 옷감에 굳어버리니 꼭 찬물로 헹궈주세요 🙌",
-      "tags": [
-        "생활꿀팁",
-        "세탁꿀팁",
-        "얼룩제거",
-        "자취꿀팁",
-        "살림노하우",
-        "반값노트",
-        "shorts"
-      ],
-      "format": "v45_lifehack_magnet",
-      "mp4": "reels/lh02_stain.mp4",
-      "thumb": "reels/lh02_stain.jpg",
-      "match_verified": true
-    },
-    {
       "ep": "v4_top3_02",
       "code": "146",
       "title": "좁은 주방 2배 넓어졌다고 난리 난 살림 꿀템 TOP 3",
@@ -1099,12 +1038,79 @@
       },
       "youtube_id": "gJFqYCOhghc",
       "publish_at": "2026-12-23T22:00:00+09:00"
+    },
+    {
+      "ep": "lh01_microwave",
+      "code": "LH01",
+      "title": "전자레인지 찌든때 1분 만에 싹 녹이는 법 (수세미 절대 금지)",
+      "description": "전자레인지 찌든때 1분 만에 싹 녹이는 법!\n물 반 컵 + 식초 2스푼 넣고 3분 돌린 뒤 1분만 증기로 뜸 들이면 키친타월로 쓱 닦입니다.\n\n#생활꿀팁 #청소꿀팁 #자취꿀팁 #살림노하우 #전자레인지청소 #반값노트 #shorts",
+      "pinned_comment": "식초 냄새가 싫으시면 레몬 한 조각이나 소주 반 잔을 넣고 돌리셔도 살균+탈취까지 한 번에 됩니다! 주말 대청소 때 써먹으실 분들은 저장해두세요 🙌",
+      "tags": [
+        "생활꿀팁",
+        "청소꿀팁",
+        "자취꿀팁",
+        "살림노하우",
+        "전자레인지청소",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh01_microwave.mp4",
+      "thumb": "reels/lh01_microwave.jpg",
+      "match_verified": true,
+      "youtube_id": "hFdh_djw6_Y",
+      "publish_at": "2026-12-28T22:00:00+09:00"
+    },
+    {
+      "ep": "v4_top3_01",
+      "code": "154",
+      "title": "처음엔 '굳이?' 했다가 없으면 불안한 욕실 꿀템 TOP 3",
+      "description": "처음엔 '굳이?' 했다가 없으면 불안한 욕실 꿀템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 1080도 회전 워터탭 (#154) → https://bangap-note.vercel.app/?q=154\n2. 자동 치약짜개 칫솔걸이 (#113) → https://bangap-note.vercel.app/?q=113\n3. 휴대용 무선 구강세정기 (#132) → https://bangap-note.vercel.app/?q=132\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
+      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 1080도 회전 워터탭 (#154) → https://bangap-note.vercel.app/?q=154\n2. 자동 치약짜개 칫솔걸이 (#113) → https://bangap-note.vercel.app/?q=113\n3. 휴대용 무선 구강세정기 (#132) → https://bangap-note.vercel.app/?q=132",
+      "tags": [
+        "자취꿀템",
+        "살림꿀템",
+        "생활꿀템",
+        "아이디어템",
+        "반값노트",
+        "shorts"
+      ],
+      "mp4": "reels/v4_top3_01.mp4",
+      "thumb": "reels/v4_top3_01.jpg",
+      "match_verified": true,
+      "match_verdict": "same_design",
+      "match_confidence": 0.95,
+      "format": "v45_top3",
+      "youtube_id": "U3Ci6iUya_Y",
+      "publish_at": "2026-12-29T08:00:00+09:00"
+    },
+    {
+      "ep": "lh02_stain",
+      "code": "LH02",
+      "title": "흰 옷 김칫국물 30초 만에 지우는 법 (물티슈로 문지르면 망함)",
+      "description": "흰 옷에 김칫국물 튀었을 때 물티슈로 문지르면 섬유 속으로 더 번집니다!\n주방세제 1방울 + 베이킹소다 톡톡 두드린 뒤 무조건 찬물로 헹궈주세요.\n\n#생활꿀팁 #세탁꿀팁 #얼룩제거 #자취꿀팁 #살림노하우 #반값노트 #shorts",
+      "pinned_comment": "핵심은 무조건 '찬물'입니다! 뜨거운 물을 쓰면 단백질·색소가 옷감에 굳어버리니 꼭 찬물로 헹궈주세요 🙌",
+      "tags": [
+        "생활꿀팁",
+        "세탁꿀팁",
+        "얼룩제거",
+        "자취꿀팁",
+        "살림노하우",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh02_stain.mp4",
+      "thumb": "reels/lh02_stain.jpg",
+      "match_verified": true,
+      "youtube_id": "vRh5zEgF54Y",
+      "publish_at": "2026-12-29T18:00:00+09:00"
     }
   ],
   "schedule_state": {
-    "next_date": "2026-12-24",
-    "slot_idx": 0,
-    "last_upload_date": "2026-12-21"
+    "next_date": "2026-12-29",
+    "slot_idx": 2,
+    "last_upload_date": "2026-12-28"
   },
   "held_mismatch": [
     {

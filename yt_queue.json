@@ -1,68 +1,6 @@
 {
   "pending": [
     {
-      "ep": "v4_top3_02",
-      "code": "146",
-      "title": "좁은 주방 2배 넓어졌다고 난리 난 살림 꿀템 TOP 3",
-      "description": "좁은 주방 2배 넓어졌다고 난리 난 살림 꿀템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 롤업 싱크대 식기건조대 (#146) → https://bangap-note.vercel.app/?q=146\n2. 싱크대 실리콘 물막이 매트 (#168) → https://bangap-note.vercel.app/?q=168\n3. 스마트 센서 자동 휴지통 (#165) → https://bangap-note.vercel.app/?q=165\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
-      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 롤업 싱크대 식기건조대 (#146) → https://bangap-note.vercel.app/?q=146\n2. 싱크대 실리콘 물막이 매트 (#168) → https://bangap-note.vercel.app/?q=168\n3. 스마트 센서 자동 휴지통 (#165) → https://bangap-note.vercel.app/?q=165",
-      "tags": [
-        "자취꿀템",
-        "살림꿀템",
-        "생활꿀템",
-        "아이디어템",
-        "반값노트",
-        "shorts"
-      ],
-      "mp4": "reels/v4_top3_02.mp4",
-      "thumb": "reels/v4_top3_02.jpg",
-      "match_verified": true,
-      "match_verdict": "same_design",
-      "match_confidence": 0.95,
-      "format": "v45_top3"
-    },
-    {
-      "ep": "lh04_fridge",
-      "code": "LH04",
-      "title": "냉장고 김치·반찬 묵은 냄새 0원으로 싹 없애는 법",
-      "description": "탈취제 살 필요 없이 바싹 말린 커피 찌꺼기나 먹다 남은 식빵 한 장(호일에 구멍)만 넣어두면 하룻밤 만에 냉장고 악취가 싹 사라집니다!\n\n#생활꿀팁 #냉장고청소 #냉장고냄새제거 #자취꿀팁 #살림노하우 #반값노트 #shorts",
-      "pinned_comment": "커피 찌꺼기는 물기가 남으면 곰팡이가 필 수 있으니 꼭 바싹 말려서 넣어주세요! 소주 뚜껑을 열어두는 것도 효과 만점입니다 🙌",
-      "tags": [
-        "생활꿀팁",
-        "냉장고청소",
-        "냉장고냄새제거",
-        "자취꿀팁",
-        "살림노하우",
-        "반값노트",
-        "shorts"
-      ],
-      "format": "v45_lifehack_magnet",
-      "mp4": "reels/lh04_fridge.mp4",
-      "thumb": "reels/lh04_fridge.jpg",
-      "match_verified": true
-    },
-    {
-      "ep": "v4_top3_03",
-      "code": "117",
-      "title": "요리 똥손도 10분 컷 만드는 주방 치트키 TOP 3",
-      "description": "요리 똥손도 10분 컷 만드는 주방 치트키 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 무선 미니 전동 마늘 다지기 (#117) → https://bangap-note.vercel.app/?q=117\n2. 하향 미세분사 오일 스프레이 (#136) → https://bangap-note.vercel.app/?q=136\n3. 디지털 계량스푼 전자저울 (#169) → https://bangap-note.vercel.app/?q=169\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
-      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 무선 미니 전동 마늘 다지기 (#117) → https://bangap-note.vercel.app/?q=117\n2. 하향 미세분사 오일 스프레이 (#136) → https://bangap-note.vercel.app/?q=136\n3. 디지털 계량스푼 전자저울 (#169) → https://bangap-note.vercel.app/?q=169",
-      "tags": [
-        "자취꿀템",
-        "살림꿀템",
-        "생활꿀템",
-        "아이디어템",
-        "반값노트",
-        "shorts"
-      ],
-      "mp4": "reels/v4_top3_03.mp4",
-      "thumb": "reels/v4_top3_03.jpg",
-      "match_verified": true,
-      "match_verdict": "same_design",
-      "match_confidence": 0.95,
-      "format": "v45_top3"
-    },
-    {
       "ep": "lh05_drain",
       "code": "LH05",
       "title": "막힌 싱크대 배수구 독한 약품 없이 30초 만에 뚫는 법",
@@ -1105,12 +1043,80 @@
       "match_verified": true,
       "youtube_id": "vRh5zEgF54Y",
       "publish_at": "2026-12-29T18:00:00+09:00"
+    },
+    {
+      "ep": "v4_top3_02",
+      "code": "146",
+      "title": "좁은 주방 2배 넓어졌다고 난리 난 살림 꿀템 TOP 3",
+      "description": "좁은 주방 2배 넓어졌다고 난리 난 살림 꿀템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 롤업 싱크대 식기건조대 (#146) → https://bangap-note.vercel.app/?q=146\n2. 싱크대 실리콘 물막이 매트 (#168) → https://bangap-note.vercel.app/?q=168\n3. 스마트 센서 자동 휴지통 (#165) → https://bangap-note.vercel.app/?q=165\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
+      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 롤업 싱크대 식기건조대 (#146) → https://bangap-note.vercel.app/?q=146\n2. 싱크대 실리콘 물막이 매트 (#168) → https://bangap-note.vercel.app/?q=168\n3. 스마트 센서 자동 휴지통 (#165) → https://bangap-note.vercel.app/?q=165",
+      "tags": [
+        "자취꿀템",
+        "살림꿀템",
+        "생활꿀템",
+        "아이디어템",
+        "반값노트",
+        "shorts"
+      ],
+      "mp4": "reels/v4_top3_02.mp4",
+      "thumb": "reels/v4_top3_02.jpg",
+      "match_verified": true,
+      "match_verdict": "same_design",
+      "match_confidence": 0.95,
+      "format": "v45_top3",
+      "youtube_id": "lPGmOZ8habI",
+      "publish_at": "2026-12-30T08:00:00+09:00"
+    },
+    {
+      "ep": "lh04_fridge",
+      "code": "LH04",
+      "title": "냉장고 김치·반찬 묵은 냄새 0원으로 싹 없애는 법",
+      "description": "탈취제 살 필요 없이 바싹 말린 커피 찌꺼기나 먹다 남은 식빵 한 장(호일에 구멍)만 넣어두면 하룻밤 만에 냉장고 악취가 싹 사라집니다!\n\n#생활꿀팁 #냉장고청소 #냉장고냄새제거 #자취꿀팁 #살림노하우 #반값노트 #shorts",
+      "pinned_comment": "커피 찌꺼기는 물기가 남으면 곰팡이가 필 수 있으니 꼭 바싹 말려서 넣어주세요! 소주 뚜껑을 열어두는 것도 효과 만점입니다 🙌",
+      "tags": [
+        "생활꿀팁",
+        "냉장고청소",
+        "냉장고냄새제거",
+        "자취꿀팁",
+        "살림노하우",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh04_fridge.mp4",
+      "thumb": "reels/lh04_fridge.jpg",
+      "match_verified": true,
+      "youtube_id": "02nuVNybQnA",
+      "publish_at": "2026-12-30T18:00:00+09:00"
+    },
+    {
+      "ep": "v4_top3_03",
+      "code": "117",
+      "title": "요리 똥손도 10분 컷 만드는 주방 치트키 TOP 3",
+      "description": "요리 똥손도 10분 컷 만드는 주방 치트키 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 무선 미니 전동 마늘 다지기 (#117) → https://bangap-note.vercel.app/?q=117\n2. 하향 미세분사 오일 스프레이 (#136) → https://bangap-note.vercel.app/?q=136\n3. 디지털 계량스푼 전자저울 (#169) → https://bangap-note.vercel.app/?q=169\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
+      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 무선 미니 전동 마늘 다지기 (#117) → https://bangap-note.vercel.app/?q=117\n2. 하향 미세분사 오일 스프레이 (#136) → https://bangap-note.vercel.app/?q=136\n3. 디지털 계량스푼 전자저울 (#169) → https://bangap-note.vercel.app/?q=169",
+      "tags": [
+        "자취꿀템",
+        "살림꿀템",
+        "생활꿀템",
+        "아이디어템",
+        "반값노트",
+        "shorts"
+      ],
+      "mp4": "reels/v4_top3_03.mp4",
+      "thumb": "reels/v4_top3_03.jpg",
+      "match_verified": true,
+      "match_verdict": "same_design",
+      "match_confidence": 0.95,
+      "format": "v45_top3",
+      "youtube_id": "tO2IddPoP8E",
+      "publish_at": "2026-12-30T22:00:00+09:00"
     }
   ],
   "schedule_state": {
-    "next_date": "2026-12-29",
-    "slot_idx": 2,
-    "last_upload_date": "2026-12-28"
+    "next_date": "2026-12-31",
+    "slot_idx": 0,
+    "last_upload_date": "2026-12-29"
   },
   "held_mismatch": [
     {

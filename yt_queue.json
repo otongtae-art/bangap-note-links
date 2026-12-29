@@ -1,68 +1,6 @@
 {
   "pending": [
     {
-      "ep": "lh05_drain",
-      "code": "LH05",
-      "title": "막힌 싱크대 배수구 독한 약품 없이 30초 만에 뚫는 법",
-      "description": "독한 배수구 약품 대신 베이킹소다 반 컵 + 식초 1컵 붓고 5분 뒤 뜨거운 물 한 주전자만 부어주면 막힘과 악취가 한 번에 싹 내려갑니다!\n\n#생활꿀팁 #싱크대막힘 #배수구청소 #자취꿀팁 #살림노하우 #반값노트 #shorts",
-      "pinned_comment": "한 달에 한 번만 이렇게 관리해줘도 싱크대 기름때 막힘이랑 하수구 냄새가 아예 안 올라옵니다! 자취생 친구한테 공유해두세요 🙌",
-      "tags": [
-        "생활꿀팁",
-        "싱크대막힘",
-        "배수구청소",
-        "자취꿀팁",
-        "살림노하우",
-        "반값노트",
-        "shorts"
-      ],
-      "format": "v45_lifehack_magnet",
-      "mp4": "reels/lh05_drain.mp4",
-      "thumb": "reels/lh05_drain.jpg",
-      "match_verified": true
-    },
-    {
-      "ep": "v4_top3_04",
-      "code": "138",
-      "title": "카페 안 가게 만드는 1~2만원대 홈카페 꿀템 TOP 3",
-      "description": "카페 안 가게 만드는 1~2만원대 홈카페 꿀템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 무선 전동 커피 그라인더 (#138) → https://bangap-note.vercel.app/?q=138\n2. 진공 밀폐 커피 원두 보관통 (#142) → https://bangap-note.vercel.app/?q=142\n3. 무선 미니 전동 우유 거품기 (#163) → https://bangap-note.vercel.app/?q=163\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
-      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 무선 전동 커피 그라인더 (#138) → https://bangap-note.vercel.app/?q=138\n2. 진공 밀폐 커피 원두 보관통 (#142) → https://bangap-note.vercel.app/?q=142\n3. 무선 미니 전동 우유 거품기 (#163) → https://bangap-note.vercel.app/?q=163",
-      "tags": [
-        "자취꿀템",
-        "살림꿀템",
-        "생활꿀템",
-        "아이디어템",
-        "반값노트",
-        "shorts"
-      ],
-      "mp4": "reels/v4_top3_04.mp4",
-      "thumb": "reels/v4_top3_04.jpg",
-      "match_verified": true,
-      "match_verdict": "same_design",
-      "match_confidence": 0.95,
-      "format": "v45_top3"
-    },
-    {
-      "ep": "v4_top3_05",
-      "code": "126",
-      "title": "친구 놀러 오면 무조건 물어보는 신박한 주방템 TOP 3",
-      "description": "친구 놀러 오면 무조건 물어보는 신박한 주방템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 원터치 푸쉬 대형 얼음트레이 (#126) → https://bangap-note.vercel.app/?q=126\n2. 전동 과일 감자 껍질깎이 (#128) → https://bangap-note.vercel.app/?q=128\n3. 가정용 자동 만두 성형기 (#149) → https://bangap-note.vercel.app/?q=149\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
-      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 원터치 푸쉬 대형 얼음트레이 (#126) → https://bangap-note.vercel.app/?q=126\n2. 전동 과일 감자 껍질깎이 (#128) → https://bangap-note.vercel.app/?q=128\n3. 가정용 자동 만두 성형기 (#149) → https://bangap-note.vercel.app/?q=149",
-      "tags": [
-        "자취꿀템",
-        "살림꿀템",
-        "생활꿀템",
-        "아이디어템",
-        "반값노트",
-        "shorts"
-      ],
-      "mp4": "reels/v4_top3_05.mp4",
-      "thumb": "reels/v4_top3_05.jpg",
-      "match_verified": true,
-      "match_verdict": "same_design",
-      "match_confidence": 0.95,
-      "format": "v45_top3"
-    },
-    {
       "ep": "v4_top3_06",
       "code": "111",
       "title": "헌 옷 새 옷 만들고 옷장 2배 넓히는 꿀템 TOP 3",
@@ -1111,12 +1049,80 @@
       "format": "v45_top3",
       "youtube_id": "tO2IddPoP8E",
       "publish_at": "2026-12-30T22:00:00+09:00"
+    },
+    {
+      "ep": "lh05_drain",
+      "code": "LH05",
+      "title": "막힌 싱크대 배수구 독한 약품 없이 30초 만에 뚫는 법",
+      "description": "독한 배수구 약품 대신 베이킹소다 반 컵 + 식초 1컵 붓고 5분 뒤 뜨거운 물 한 주전자만 부어주면 막힘과 악취가 한 번에 싹 내려갑니다!\n\n#생활꿀팁 #싱크대막힘 #배수구청소 #자취꿀팁 #살림노하우 #반값노트 #shorts",
+      "pinned_comment": "한 달에 한 번만 이렇게 관리해줘도 싱크대 기름때 막힘이랑 하수구 냄새가 아예 안 올라옵니다! 자취생 친구한테 공유해두세요 🙌",
+      "tags": [
+        "생활꿀팁",
+        "싱크대막힘",
+        "배수구청소",
+        "자취꿀팁",
+        "살림노하우",
+        "반값노트",
+        "shorts"
+      ],
+      "format": "v45_lifehack_magnet",
+      "mp4": "reels/lh05_drain.mp4",
+      "thumb": "reels/lh05_drain.jpg",
+      "match_verified": true,
+      "youtube_id": "67xMpBJT4PM",
+      "publish_at": "2026-12-31T08:00:00+09:00"
+    },
+    {
+      "ep": "v4_top3_04",
+      "code": "138",
+      "title": "카페 안 가게 만드는 1~2만원대 홈카페 꿀템 TOP 3",
+      "description": "카페 안 가게 만드는 1~2만원대 홈카페 꿀템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 무선 전동 커피 그라인더 (#138) → https://bangap-note.vercel.app/?q=138\n2. 진공 밀폐 커피 원두 보관통 (#142) → https://bangap-note.vercel.app/?q=142\n3. 무선 미니 전동 우유 거품기 (#163) → https://bangap-note.vercel.app/?q=163\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
+      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 무선 전동 커피 그라인더 (#138) → https://bangap-note.vercel.app/?q=138\n2. 진공 밀폐 커피 원두 보관통 (#142) → https://bangap-note.vercel.app/?q=142\n3. 무선 미니 전동 우유 거품기 (#163) → https://bangap-note.vercel.app/?q=163",
+      "tags": [
+        "자취꿀템",
+        "살림꿀템",
+        "생활꿀템",
+        "아이디어템",
+        "반값노트",
+        "shorts"
+      ],
+      "mp4": "reels/v4_top3_04.mp4",
+      "thumb": "reels/v4_top3_04.jpg",
+      "match_verified": true,
+      "match_verdict": "same_design",
+      "match_confidence": 0.95,
+      "format": "v45_top3",
+      "youtube_id": "FxV0JKXKJ8c",
+      "publish_at": "2026-12-31T18:00:00+09:00"
+    },
+    {
+      "ep": "v4_top3_05",
+      "code": "126",
+      "title": "친구 놀러 오면 무조건 물어보는 신박한 주방템 TOP 3",
+      "description": "친구 놀러 오면 무조건 물어보는 신박한 주방템 TOP 3\n\n👇 영상 속 제품 번호 확인 (프로필 상단 링크에서 번호 검색!) 👇\n1. 원터치 푸쉬 대형 얼음트레이 (#126) → https://bangap-note.vercel.app/?q=126\n2. 전동 과일 감자 껍질깎이 (#128) → https://bangap-note.vercel.app/?q=128\n3. 가정용 자동 만두 성형기 (#149) → https://bangap-note.vercel.app/?q=149\n\n#자취꿀템 #살림꿀템 #생활꿀템 #아이디어템 #반값노트 #shorts",
+      "pinned_comment": "👇 영상 속 제품 빠른 확인 방법 👇\n동그란 프로필 사진 클릭 → 상단 링크(반값노트)에서 번호 검색!\n\n1. 원터치 푸쉬 대형 얼음트레이 (#126) → https://bangap-note.vercel.app/?q=126\n2. 전동 과일 감자 껍질깎이 (#128) → https://bangap-note.vercel.app/?q=128\n3. 가정용 자동 만두 성형기 (#149) → https://bangap-note.vercel.app/?q=149",
+      "tags": [
+        "자취꿀템",
+        "살림꿀템",
+        "생활꿀템",
+        "아이디어템",
+        "반값노트",
+        "shorts"
+      ],
+      "mp4": "reels/v4_top3_05.mp4",
+      "thumb": "reels/v4_top3_05.jpg",
+      "match_verified": true,
+      "match_verdict": "same_design",
+      "match_confidence": 0.95,
+      "format": "v45_top3",
+      "youtube_id": "j47qPTtPQBk",
+      "publish_at": "2026-12-31T22:00:00+09:00"
     }
   ],
   "schedule_state": {
-    "next_date": "2026-12-31",
+    "next_date": "2027-01-01",
     "slot_idx": 0,
-    "last_upload_date": "2026-12-29"
+    "last_upload_date": "2026-12-30"
   },
   "held_mismatch": [
     {
